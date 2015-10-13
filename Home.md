@@ -15,6 +15,7 @@
 | attribute               | 属性 | マイクロソフト用語集 |
 | borrow                  | ボロー |
 | borrowing               | ボローイング |
+| chapter | 章 |
 | conditional compilation | 条件付きコンパイル |
 | document                | ドキュメント、ドキュメントを作成する |
 | documentation           | ドキュメント |
@@ -27,6 +28,7 @@
 | ownership               | 所有権 |
 | return                  | 戻す |
 | return value            | 戻り値 | マイクロソフト用語集 |
+| section | セクション |
 
 ## 参考資料
 
