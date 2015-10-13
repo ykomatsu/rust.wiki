@@ -15,7 +15,7 @@
 | attribute               | 属性 | マイクロソフト用語集 |
 | borrow                  | ボロー |
 | borrowing               | ボローイング |
-| chapter | 章 |
+| chapter                 | 章 |
 | conditional compilation | 条件付きコンパイル |
 | document                | ドキュメント、ドキュメントを作成する |
 | documentation           | ドキュメント |
@@ -23,14 +23,15 @@
 | documentation test      | ドキュメンテーションテスト |
 | dangling pointer        | 指示先の不正なポインター |
 | garbage collector       | ガベージコレクター | マイクロソフト用語集 |
-| immutable | イミュータブル |
+| immutable               | イミュータブル |
 | interface               | インターフェイス | マイクロソフト用語集 |
 | move semantics          | ムーブセマンティクス |
-| mutable | ミュータブル |
+| mutable                 | ミュータブル |
 | ownership               | 所有権 |
 | return                  | 戻す |
 | return value            | 戻り値 | マイクロソフト用語集 |
-| section | セクション |
+| section                 | セクション |
+| semantics               | セマンティクス、意味 |
 
 ## 参考資料
 
