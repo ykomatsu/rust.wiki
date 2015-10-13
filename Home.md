@@ -23,8 +23,10 @@
 | documentation test      | ドキュメンテーションテスト |
 | dangling pointer        | 指示先の不正なポインター |
 | garbage collector       | ガベージコレクター | マイクロソフト用語集 |
+| immutable | イミュータブル |
 | interface               | インターフェイス | マイクロソフト用語集 |
 | move semantics          | ムーブセマンティクス |
+| mutable | ミュータブル |
 | ownership               | 所有権 |
 | return                  | 戻す |
 | return value            | 戻り値 | マイクロソフト用語集 |
