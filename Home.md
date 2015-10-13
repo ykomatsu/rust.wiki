@@ -32,6 +32,9 @@
 | return value            | 戻り値 | マイクロソフト用語集 |
 | section                 | セクション |
 | semantics               | セマンティクス、意味 |
+| syntactic sugar | 糖衣構文 |
+| syntax | 構文 |
+| syntax extension | 構文拡張 |
 
 ## 参考資料
 
