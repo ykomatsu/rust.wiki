@@ -21,6 +21,7 @@ document                | ドキュメント、ドキュメントを作成する
 documentation           | ドキュメント
 documentation comment   | ドキュメンテーションコメント
 documentation test      | ドキュメンテーションテスト
+encode                  | エンコードする、コード化する
 dangling pointer        | 指示先の不正なポインター
 garbage collector       | ガベージコレクター | マイクロソフト用語集
 immutable               | イミュータブル
