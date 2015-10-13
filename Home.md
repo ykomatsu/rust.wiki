@@ -1,11 +1,39 @@
-*Hey, listen! Rust is alpha-level software with many known bugs, incomplete features and planned future changes. Use at your own risk, expect some instability, disruption and source-level incompatibility for a while yet.*
+# 日本語訳について
 
-Is this your first time? Then perhaps you would like to [[peruse the docs|Docs]] and [[build the compiler|Note getting started developing Rust]].
+## ルール
 
-Want to contribute? [[We love that|Note guide for new contributors]].
+* 本文は敬体（ですます調）
+* 章、セクションの題名は体言止め
+   * 例外
+      * Getting Started - 始めましょう
+* 句読点は「、」、「。」
 
-Rust is developed through an open process by kindly folks who congregate in [#rust on irc.mozilla.org][pound-rust]. If you run into problems, IRC is a good place to ask for help. Please [be nice](https://github.com/mozilla/rust/wiki/Note-development-policy#conduct).
+## 訳語
 
-Please follow some [[conventions|Note wiki conventions]] when editing this wiki.
+| 英語 | 日本語 | 出典 |
+|---|---|---|
+| attribute               | 属性 | マイクロソフト用語集 |
+| borrow                  | ボロー |
+| borrowing               | ボローイング |
+| conditional compilation | 条件付きコンパイル |
+| document                | ドキュメント、ドキュメントを作成する |
+| documentation           | ドキュメント |
+| documentation comment   | ドキュメンテーションコメント |
+| documentation test      | ドキュメンテーションテスト |
+| dangling pointer        | 指示先の不正なポインター |
+| garbage collector       | ガベージコレクター | マイクロソフト用語集 |
+| interface               | インターフェイス | マイクロソフト用語集 |
+| move semantics          | ムーブセマンティクス |
+| ownership               | 所有権 |
+| return                  | 戻す |
+| return value            | 戻り値 | マイクロソフト用語集 |
 
-[pound-rust]: http://chat.mibbit.com/?server=irc.mozilla.org&channel=%23rust
+## 参考資料
+
+* [マイクロソフトランゲージポータル][0]
+* [JTF日本語標準スタイルガイド（翻訳用）][1]
+* [JTF標準スタイルガイド12のルール][2]
+
+[0]: http://www.microsoft.com/Language/ja-jp/Default.aspx
+[1]: https://www.jtf.jp/jp/style_guide/pdf/jtf_style_guide.pdf
+[2]: https://www.jtf.jp/jp/style_guide/pdf/jtf_style_guide_rule12.pdf
