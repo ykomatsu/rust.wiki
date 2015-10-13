@@ -38,6 +38,7 @@ syntactic sugar         | 糖衣構文
 syntax                  | 構文 | マイクロソフト用語集
 syntax extension        | 構文拡張
 testability             | テスト可能性
+undocumented            | ドキュメント化されていない
 
 ## 参考資料
 
