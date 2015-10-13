@@ -28,6 +28,7 @@ interface               | インターフェイス | マイクロソフト用語
 move semantics          | ムーブセマンティクス
 mutable                 | ミュータブル
 ownership               | 所有権
+prefix                  | プレフィックス | マイクロソフト用語集
 return                  | 戻す
 return value            | 戻り値 | マイクロソフト用語集
 section                 | セクション | マイクロソフト用語集
@@ -36,6 +37,7 @@ semantics               | 意味
 syntactic sugar         | 糖衣構文
 syntax                  | 構文 | マイクロソフト用語集
 syntax extension        | 構文拡張
+testability             | テスト可能性
 
 ## 参考資料
 
