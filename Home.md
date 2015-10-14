@@ -26,6 +26,9 @@ dangling pointer        | 指示先の不正なポインター
 garbage collector       | ガベージコレクター | マイクロソフト用語集
 immutable               | イミュータブル
 interface               | インターフェイス | マイクロソフト用語集
+iterator                | イテレーター
+mangle                  | マングル
+mangling                | マングリング
 move semantics          | ムーブセマンティクス
 mutable                 | ミュータブル
 ownership               | 所有権
