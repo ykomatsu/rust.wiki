@@ -35,6 +35,7 @@ move semantics          | ムーブセマンティクス
 mutable                 | ミュータブル
 ownership               | 所有権
 prefix                  | プレフィックス | マイクロソフト用語集
+range                   | レンジ
 return                  | 戻す
 return value            | 戻り値 | マイクロソフト用語集
 section                 | セクション | マイクロソフト用語集
