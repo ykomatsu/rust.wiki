@@ -23,6 +23,7 @@ documentation comment   | ドキュメンテーションコメント
 documentation test      | ドキュメンテーションテスト
 encode                  | エンコードする、コード化する
 dangling pointer        | 指示先の不正なポインター
+dereference             | デリファレンス
 garbage collector       | ガベージコレクター | マイクロソフト用語集
 immutable               | イミュータブル
 interface               | インターフェイス | マイクロソフト用語集
