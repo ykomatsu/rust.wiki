@@ -17,6 +17,7 @@ borrow                  | ボロー
 borrowing               | ボローイング
 chapter                 | 章
 conditional compilation | 条件付きコンパイル
+consumer                | コンシューマー | マイクロソフト用語集
 document                | ドキュメント、ドキュメントを作成する
 documentation           | ドキュメント
 documentation comment   | ドキュメンテーションコメント
@@ -28,7 +29,7 @@ garbage collector       | ガベージコレクター | マイクロソフト用
 immutable               | イミュータブル
 interface               | インターフェイス | マイクロソフト用語集
 iterator                | イテレーター
-mangle                  | マングル
+laziness                | 遅延
 mangling                | マングリング
 move semantics          | ムーブセマンティクス
 mutable                 | ミュータブル
