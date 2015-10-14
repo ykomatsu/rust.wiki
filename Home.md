@@ -40,6 +40,7 @@ return value            | 戻り値 | マイクロソフト用語集
 section                 | セクション | マイクロソフト用語集
 semantics               | セマンティクス | マイクロソフト用語集
 semantics               | 意味
+sequence                | シーケンス
 syntactic sugar         | 糖衣構文
 syntax                  | 構文 | マイクロソフト用語集
 syntax extension        | 構文拡張
