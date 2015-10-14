@@ -10,44 +10,7 @@
 
 ## 訳語
 
-英語 | 日本語 | 出典
----|---|---
-attribute               | 属性 | マイクロソフト用語集
-borrow                  | ボロー
-borrowing               | ボローイング
-chapter                 | 章
-conditional compilation | 条件付きコンパイル
-consumer                | コンシューマー | マイクロソフト用語集
-document                | ドキュメント、ドキュメントを作成する
-documentation           | ドキュメント
-documentation comment   | ドキュメンテーションコメント
-documentation test      | ドキュメンテーションテスト
-encode                  | エンコードする、コード化する
-dangling pointer        | 指示先の不正なポインター
-dereference             | デリファレンス
-garbage collector       | ガベージコレクター | マイクロソフト用語集
-immutable               | イミュータブル
-interface               | インターフェイス | マイクロソフト用語集
-iterator                | イテレーター
-laziness                | 遅延
-mangling                | マングリング
-move                    | ムーブ
-move semantics          | ムーブセマンティクス
-mutable                 | ミュータブル
-ownership               | 所有権
-prefix                  | プレフィックス | マイクロソフト用語集
-range                   | レンジ
-return                  | 戻す
-return value            | 戻り値 | マイクロソフト用語集
-section                 | セクション | マイクロソフト用語集
-semantics               | セマンティクス | マイクロソフト用語集
-semantics               | 意味
-sequence                | シーケンス
-syntactic sugar         | 糖衣構文
-syntax                  | 構文 | マイクロソフト用語集
-syntax extension        | 構文拡張
-testability             | テスト可能性
-undocumented            | ドキュメント化されていない
+[[訳語]]
 
 ## 参考資料
 
