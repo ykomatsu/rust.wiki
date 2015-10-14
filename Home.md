@@ -31,6 +31,7 @@ interface               | インターフェイス | マイクロソフト用語
 iterator                | イテレーター
 laziness                | 遅延
 mangling                | マングリング
+move                    | ムーブ
 move semantics          | ムーブセマンティクス
 mutable                 | ミュータブル
 ownership               | 所有権
